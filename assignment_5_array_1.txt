@@ -1,0 +1,58 @@
+1. WAP to enter n elements in an array and print the array
+2. WAP to program to calculate the sum of all elements of the array.
+3. WAP to program to calculate the sum of all even elements and all odd elements of the array
+4. WAP to find an element in an array.
+5. WAP to replace all elements with 0 which is multiples of 5
+6. WAP to sort the array
+7. WAP to search an element in an array using binary search.
+8. WAP to insert an element in an array at a specific position.
+9. WAP to delete an element from an array at a specific position.
+10. WAP to count the occurrence of all elements in the array
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
